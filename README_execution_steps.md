@@ -68,3 +68,7 @@ On success the terminal shows `Signup completed successfully!` and `success.png`
 
 ## AI assistance
 An AI assistant (Claude) helped with parts of the script, this README and the test report layout.
+
+## Demo Video
+[Watch demo video]
+(https://drive.google.com/file/d/1ar_AmGla-sdU5dr7ElWDjTraxz31Y6ZN/view?usp=sharing)
